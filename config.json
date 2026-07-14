@@ -1,0 +1,16 @@
+{
+  "bot": {
+    "prefix": "!",
+    "owner_ids": [123456789],
+    "allowed_admin_roles": [987654321],
+    "embed_color": 3092790
+  },
+  "logging": {
+    "level": "INFO",
+    "audit_log": "logs/audit.log"
+  },
+  "database": {
+    "type": "sqlite",
+    "path": "data/rox-d.db"
+  }
+}
